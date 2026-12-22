@@ -1,0 +1,50 @@
+/* Styles communs à toute l'application */
+:root {
+  --ink: #1d2548;
+  --muted: #596080;
+  --line: #ccd1e0;
+  --page: #f1f3f8;
+  --accent: #ffb52e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family:
+    'Segoe UI',
+    system-ui,
+    -apple-system,
+    Roboto,
+    sans-serif;
+  line-height: 1.55;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  line-height: 1.15;
+}
+
+h2 {
+  line-height: 1.25;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid #4f7cff;
+  outline-offset: 2px;
+}
