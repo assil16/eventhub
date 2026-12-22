@@ -8,9 +8,8 @@ Application Angular qui présente les activités d'une association étudiante : 
 | --- | --- |
 | Angular et Angular CLI | 21.2 |
 | TypeScript | 5.9 |
-| Node.js | 22.24 |
-| npm | 10.9 |
-
+| Node.js | 26.13 |
+| npm | 10.4 |
 ## Installation et lancement
 
 ```bash
